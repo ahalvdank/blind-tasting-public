@@ -1,0 +1,489 @@
+{
+  "almond": {
+    "src": "/aromas/almond.webp",
+    "title": "Almonds 1.jpg",
+    "author": "Loadmaster (David R. Tribble)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almonds_1.jpg"
+  },
+  "apple": {
+    "src": "/aromas/apple.webp",
+    "title": "Red Apple.jpg",
+    "author": "Abhijit Tembhekar from Mumbai, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+  },
+  "apricot": {
+    "src": "/aromas/apricot.webp",
+    "title": "Apricot whole444.jpg",
+    "author": "Benjamint444",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apricot_whole444.jpg"
+  },
+  "asparagus": {
+    "src": "/aromas/asparagus.webp",
+    "title": "Asparagus-Bundle.jpg",
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asparagus-Bundle.jpg"
+  },
+  "baked-red-fruit": {
+    "src": "/aromas/baked-red-fruit.webp",
+    "title": "Strawberry Rose Water Cobbler (140490983).jpeg",
+    "author": "J Doll",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberry_Rose_Water_Cobbler_(140490983).jpeg"
+  },
+  "band-aid": {
+    "src": "/aromas/band-aid.webp",
+    "title": "Adhesive bandage on a hand following a dog bite, Singapore - 20121225.jpg",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adhesive_bandage_on_a_hand_following_a_dog_bite,_Singapore_-_20121225.jpg"
+  },
+  "bell-pepper": {
+    "src": "/aromas/bell-pepper.webp",
+    "title": "Red bell pepper.jpg",
+    "author": "AntanO",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg"
+  },
+  "biscuit": {
+    "src": "/aromas/biscuit.webp",
+    "title": "Popeyes biscuits.JPG",
+    "author": "BrokenSphere",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Popeyes_biscuits.JPG"
+  },
+  "bruised-apple": {
+    "src": "/aromas/bruised-apple.webp",
+    "title": "Rotten apple under the tree.jpg",
+    "author": "Sally V",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotten_apple_under_the_tree.jpg"
+  },
+  "caramel": {
+    "src": "/aromas/caramel.webp",
+    "title": "2021-07-08 09 37 06 An individual Werther's Original Soft Caramel candy in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-07-08_09_37_06_An_individual_Werther%27s_Original_Soft_Caramel_candy_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+  },
+  "chalk": {
+    "src": "/aromas/chalk.webp",
+    "title": "Chalk (Annona Chalk, Upper Cretaceous; White Cliffs of the Little River, Arkansas, USA) (40795385595).jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chalk_(Annona_Chalk,_Upper_Cretaceous;_White_Cliffs_of_the_Little_River,_Arkansas,_USA)_(40795385595).jpg"
+  },
+  "chives": {
+    "src": "/aromas/chives.webp",
+    "title": "Cocinando.jpg",
+    "author": "Gabriela sellart",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocinando.jpg"
+  },
+  "cigar": {
+    "src": "/aromas/cigar.webp",
+    "title": "MonteCristo Cigar.jpg",
+    "author": "Thermos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MonteCristo_Cigar.jpg"
+  },
+  "cigarette": {
+    "src": "/aromas/cigarette.webp",
+    "title": "Cigarette-s x.jpeg",
+    "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cigarette-s_x.jpeg"
+  },
+  "cinnamon": {
+    "src": "/aromas/cinnamon.webp",
+    "title": "Canelle Cinnamomum burmanni Luc Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"
+  },
+  "clove": {
+    "src": "/aromas/clove.webp",
+    "title": "Cloves.JPG",
+    "author": "Jorge Barrios",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloves.JPG"
+  },
+  "coconut": {
+    "src": "/aromas/coconut.webp",
+    "title": "Kokosnuss-Coconut.jpg",
+    "author": "Robert Wetzlmayr",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kokosnuss-Coconut.jpg"
+  },
+  "cucumber": {
+    "src": "/aromas/cucumber.webp",
+    "title": "Greek yoghurt cucumbers garlic.jpg",
+    "author": "Nikodem Nijaki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greek_yoghurt_cucumbers_garlic.jpg"
+  },
+  "dill": {
+    "src": "/aromas/dill.webp",
+    "title": "Fresh Dill Leaves.JPG",
+    "author": "Miansari66",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Dill_Leaves.JPG"
+  },
+  "dirt": {
+    "src": "/aromas/dirt.webp",
+    "title": "Soil material containing Sand, silt, clay.jpg",
+    "author": "Soil Science",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soil_material_containing_Sand,_silt,_clay.jpg"
+  },
+  "dried-red-fruit": {
+    "src": "/aromas/dried-red-fruit.webp",
+    "title": "Dried cherries.JPG",
+    "author": "Geoff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_cherries.JPG"
+  },
+  "fig": {
+    "src": "/aromas/fig.webp",
+    "title": "Fig (Ficus carica) fruit halved.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fig_(Ficus_carica)_fruit_halved.jpg"
+  },
+  "flint": {
+    "src": "/aromas/flint.webp",
+    "title": "Prehistoric Flint Nodule (FindID 488038).jpg",
+    "author": "Durham County Council, Emma Morris, 2012-02-10 15:34:31",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prehistoric_Flint_Nodule_(FindID_488038).jpg"
+  },
+  "forest": {
+    "src": "/aromas/forest.webp",
+    "title": "Forest Floor DSC 0558.jpg",
+    "author": "Kalyan Varma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_Floor_DSC_0558.jpg"
+  },
+  "gooseberry": {
+    "src": "/aromas/gooseberry.webp",
+    "title": "Gooseberries.JPG",
+    "author": "Pavel Leman",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gooseberries.JPG"
+  },
+  "grapefruit": {
+    "src": "/aromas/grapefruit.webp",
+    "title": "Citrus paradisi (Grapefruit, pink) white bg.jpg",
+    "author": "Citrus_paradisi_(Grapefruit,_pink).jpg: א (Aleph)\nderivative work: — raeky",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_paradisi_(Grapefruit,_pink)_white_bg.jpg"
+  },
+  "grass": {
+    "src": "/aromas/grass.webp",
+    "title": "Freshly cut grass (3511610082).jpg",
+    "author": "Alan Light",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freshly_cut_grass_(3511610082).jpg"
+  },
+  "hay": {
+    "src": "/aromas/hay.webp",
+    "title": "Foin meule Roumanie.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foin_meule_Roumanie.jpg"
+  },
+  "horse": {
+    "src": "/aromas/horse.webp",
+    "title": "Horse December 2014-1.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse_December_2014-1.jpg"
+  },
+  "leather": {
+    "src": "/aromas/leather.webp",
+    "title": "Leather items.jpg",
+    "author": "Ivan Radic",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leather_items.jpg"
+  },
+  "lemon": {
+    "src": "/aromas/lemon.webp",
+    "title": "Lemon.jpg",
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon.jpg"
+  },
+  "lime": {
+    "src": "/aromas/lime.webp",
+    "title": "Lime-Whole-Split.jpg",
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg"
+  },
+  "mud": {
+    "src": "/aromas/mud.webp",
+    "title": "Dirt road, Ondřejovsko (2).jpg",
+    "author": "Pavel Ševela",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirt_road,_Ond%C5%99ejovsko_(2).jpg"
+  },
+  "mushroom": {
+    "src": "/aromas/mushroom.webp",
+    "title": "Dried mushrooms.jpg",
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dried_mushrooms.jpg"
+  },
+  "orange-peel": {
+    "src": "/aromas/orange-peel.webp",
+    "title": "Orange Peel (4791450199).jpg",
+    "author": "Emilian Robert Vicol from Com. Balanesti, Romania",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orange_Peel_(4791450199).jpg"
+  },
+  "peach": {
+    "src": "/aromas/peach.webp",
+    "title": "Autumn Red peaches.jpg",
+    "author": "Jack Dykinga, USDA",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+  },
+  "pear": {
+    "src": "/aromas/pear.webp",
+    "title": "Pear DS.jpg",
+    "author": "Augustus Binu : flickr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg"
+  },
+  "petrol": {
+    "src": "/aromas/petrol.webp",
+    "title": "Diverse Kanisterformen.png",
+    "author": "Thiemo Schuff",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diverse_Kanisterformen.png"
+  },
+  "pine": {
+    "src": "/aromas/pine.webp",
+    "title": "Isolated Scots pine on the edge of Black Down, New Forest - geograph.org.uk - 294674.jpg",
+    "author": "Jim Champion",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isolated_Scots_pine_on_the_edge_of_Black_Down,_New_Forest_-_geograph.org.uk_-_294674.jpg"
+  },
+  "plum": {
+    "src": "/aromas/plum.webp",
+    "title": "Red-Plums.jpg",
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-Plums.jpg"
+  },
+  "prune": {
+    "src": "/aromas/prune.webp",
+    "title": "Plum dry.JPG",
+    "author": "Miansari66",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_dry.JPG"
+  },
+  "raisin": {
+    "src": "/aromas/raisin.webp",
+    "title": "Sunmaid-Raisin-Pile.jpg",
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunmaid-Raisin-Pile.jpg"
+  },
+  "raspberry": {
+    "src": "/aromas/raspberry.webp",
+    "title": "Raspberry - whole (Rubus idaeus).jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg"
+  },
+  "red-cherry": {
+    "src": "/aromas/red-cherry.webp",
+    "title": "Cherry Stella444.jpg",
+    "author": "Benjamint444, edited by Fir0002",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg"
+  },
+  "smoke": {
+    "src": "/aromas/smoke.webp",
+    "title": "Cigar Smoke and Campfire (2441472140).jpg",
+    "author": "William J Sisti from Morristown, NJ, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cigar_Smoke_and_Campfire_(2441472140).jpg"
+  },
+  "stewed-fruit": {
+    "src": "/aromas/stewed-fruit.webp",
+    "title": "Birnenkompott.jpg",
+    "author": "User:MarkusHagenlocher",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birnenkompott.jpg"
+  },
+  "straw": {
+    "src": "/aromas/straw.webp",
+    "title": "In Val d'Orcia.jpg",
+    "author": "JP Vets",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:In_Val_d%27Orcia.jpg"
+  },
+  "sweaty-saddle": {
+    "src": "/aromas/sweaty-saddle.webp",
+    "title": "Miniature Hand Made 1 8th scale western saddle (6338759214).jpg",
+    "author": "Heather Moreton from Louisville, KY, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miniature_Hand_Made_1_8th_scale_western_saddle_(6338759214).jpg"
+  },
+  "toast": {
+    "src": "/aromas/toast.webp",
+    "title": "Toast-2.jpg",
+    "author": "Rainer Z ...",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toast-2.jpg"
+  },
+  "toasted-hazelnut": {
+    "src": "/aromas/toasted-hazelnut.webp",
+    "title": "Haselnuss Gr 99.jpg",
+    "author": "Horst Frank",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haselnuss_Gr_99.jpg"
+  },
+  "toffee": {
+    "src": "/aromas/toffee.webp",
+    "title": "Thorntonstoffee.jpg",
+    "author": "Stratford490",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thorntonstoffee.jpg"
+  },
+  "tomato-vine": {
+    "src": "/aromas/tomato-vine.webp",
+    "title": "Galapagos tomato blossoms (Solanum galapagense).jpg",
+    "author": "Kevin Gepford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_tomato_blossoms_(Solanum_galapagense).jpg"
+  },
+  "vanilla": {
+    "src": "/aromas/vanilla.webp",
+    "title": "Vanilla 6beans.JPG",
+    "author": "B.navez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG"
+  },
+  "vinegar": {
+    "src": "/aromas/vinegar.webp",
+    "title": "Cruet (PSF).jpg",
+    "author": "Pearson Scott Foresman",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruet_(PSF).jpg"
+  },
+  "walnut": {
+    "src": "/aromas/walnut.webp",
+    "title": "Whole Walnut Kernel.jpg",
+    "author": "Lawrencekhoo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whole_Walnut_Kernel.jpg"
+  },
+  "wet-cardboard": {
+    "src": "/aromas/wet-cardboard.webp",
+    "title": "Corrugated Cardboard.JPG",
+    "author": "Richard Wheeler (Zephyris)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG"
+  },
+  "wet-dog": {
+    "src": "/aromas/wet-dog.webp",
+    "title": "Wet dog - Tygrys.jpg",
+    "author": "Wiktor Batorski",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wet_dog_-_Tygrys.jpg"
+  },
+  "yeast": {
+    "src": "/aromas/yeast-granules-render.webp",
+    "title": "Procedural active dry yeast granules",
+    "author": "Blind Tasting project",
+    "license": "Project-generated",
+    "licenseUrl": "",
+    "sourceUrl": "https://github.com/ahalvdank/blind-tasting/blob/main/scripts/render-yeast-token.py"
+  },
+  "category:tree-fruit": { "src": null, "hue": 56 },
+  "category:citrus-fruit": { "src": null, "hue": 43 },
+  "category:tropical-fruit": { "src": null, "hue": 35 },
+  "category:red-fruit": { "src": null, "hue": 350 },
+  "category:black-fruit": { "src": null, "hue": 275 },
+  "category:baked-dried": { "src": null, "hue": 19 },
+  "category:nuts": { "src": null, "hue": 31 },
+  "category:bread": { "src": null, "hue": 41 },
+  "category:sauces": { "src": null, "hue": 18 },
+  "category:spices": { "src": null, "hue": 14 },
+  "category:oak": { "src": null, "hue": 29 },
+  "category:mineral": { "src": null, "hue": 202 },
+  "category:tobacco": { "src": null, "hue": 25 },
+  "category:barnyard": { "src": null, "hue": 28 },
+  "category:earth": { "src": null, "hue": 23 },
+  "category:herbal": { "src": null, "hue": 105 },
+  "category:vegetable": { "src": null, "hue": 121 },
+  "category:floral": { "src": null, "hue": 324 },
+  "category:cork-taint": { "src": null, "hue": 33 },
+  "category:brett": { "src": null, "hue": 22 },
+  "category:volatile-acidity": { "src": null, "hue": 72 },
+  "category:oxidized": { "src": null, "hue": 45 },
+  "category:cooked": { "src": null, "hue": 8 }
+}

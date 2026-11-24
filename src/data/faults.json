@@ -1,0 +1,10 @@
+{
+  "rate": 0.08,
+  "faults": [
+    { "id": "cork-taint", "name": "cork taint" },
+    { "id": "brett", "name": "brett" },
+    { "id": "volatile-acidity", "name": "volatile acidity" },
+    { "id": "oxidized", "name": "oxidation", "hueShift": 1 },
+    { "id": "cooked", "name": "heat damage" }
+  ]
+}

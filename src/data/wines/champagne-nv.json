@@ -1,0 +1,21 @@
+{
+  "id": "champagne-nv",
+  "answer": { "wine": "champagne", "country": "france", "region": "champagne" },
+  "style": "sparkling", "color": "white", "glass": "flute",
+  "vintage": { "nv": true, "apparentAge": [3, 5] },
+  "appearance": { "hue": 0.9, "intensity": 0.8, "hueAgeRate": 0.08, "intensityAgeRate": 0.03 },
+  "aromaIntensity": { "level": 2 },
+  "aromas": [
+    { "descriptor": "lemon", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "apple", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "pear", "prevalence": "occasional", "stage": "primary" },
+    { "descriptor": "chalk", "prevalence": "occasional", "stage": "primary" },
+    { "descriptor": "toast", "prevalence": "common", "stage": "secondary" },
+    { "descriptor": "biscuit", "prevalence": "common", "stage": "secondary" },
+    { "descriptor": "yeast", "prevalence": "occasional", "stage": "secondary" },
+    { "descriptor": "almond", "prevalence": "occasional", "stage": "tertiary" }
+  ],
+  "structure": { "carbonation": "lively", "dryness": { "level": 0 }, "acidity": { "level": 2 }, "tannin": null,
+    "body": { "level": 1, "mod": "-" }, "abvTenths": [120, 125], "residualSugarTenthsGPerL": [60, 100], "finishSec": 7 },
+  "aging": { "peak": [2, 8], "tertiaryFrom": 3 }
+}

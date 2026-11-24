@@ -1,0 +1,20 @@
+{
+  "id": "sancerre",
+  "answer": { "wine": "sauvignon-blanc", "country": "france", "region": "sancerre" },
+  "style": "still", "color": "white", "glass": "standard",
+  "vintage": { "range": [2021, 2025] },
+  "appearance": { "hue": 0.6, "intensity": 0.7, "hueAgeRate": 0.12, "intensityAgeRate": 0.05 },
+  "aromaIntensity": { "level": 2 },
+  "aromas": [
+    { "descriptor": "grapefruit", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "lemon", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "grass", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "apple", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "flint", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "gooseberry", "prevalence": "occasional", "stage": "primary" },
+    { "descriptor": "chalk", "prevalence": "occasional", "stage": "primary" }
+  ],
+  "structure": { "carbonation": "NA", "dryness": { "level": 0 }, "acidity": { "level": 2 }, "tannin": null,
+    "body": { "level": 0, "mod": "+" }, "abvTenths": [125, 135], "residualSugarTenthsGPerL": [2, 25], "finishSec": 6 },
+  "aging": { "peak": [1, 5], "tertiaryFrom": 8 }
+}

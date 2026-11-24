@@ -1,0 +1,54 @@
+.tasting-sheet {
+  --paper: #faf6ed;
+  --ink: #292421;
+  --muted: #6e625b;
+  --wine: #702f42;
+  --rule: #d8cabc;
+  box-sizing: border-box;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding: 24px clamp(16px, 5vw, 38px) 96px;
+  color: var(--ink);
+  background: var(--paper);
+  font: 16px/1.45 "Avenir Next", "Gill Sans", sans-serif;
+}
+.tasting-sheet *, .tasting-sheet *::before, .tasting-sheet *::after { box-sizing: border-box; }
+.sheet-header { padding: 4px 0 24px; border-bottom: 2px solid var(--wine); }
+.sheet-eyebrow { margin: 0 0 6px; color: var(--wine); font-size: 11px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+.sheet-header h1 { margin: 0; font: 600 clamp(30px, 7vw, 44px)/1.1 "Iowan Old Style", Baskerville, Georgia, serif; letter-spacing: -.025em; }
+.sheet-header p:last-child { margin: 10px 0 0; color: var(--muted); }
+.sheet-identity { display: grid; gap: 18px; padding: 24px 0 30px; }
+.sheet-section { padding: 12px 0 24px; border-top: 1px solid var(--rule); }
+.sheet-section h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 8px 0 20px; color: var(--wine); font: 600 27px/1.2 "Iowan Old Style", Baskerville, Georgia, serif; }
+.sheet-section h2 span { color: var(--muted); font: 600 13px/1.2 "Avenir Next", sans-serif; white-space: nowrap; }
+.sheet-field { display: block; min-width: 0; margin: 0 0 20px; color: var(--ink); font-weight: 600; }
+.sheet-field-title { display: block; margin-bottom: 9px; font-size: 14px; font-weight: 700; letter-spacing: .015em; }
+.sheet-field input[type="search"], .sheet-field select, .sheet-field textarea { display: block; width: 100%; min-height: 44px; margin-top: 7px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 4px; background: #fffdf8; color: var(--ink); font: inherit; }
+.sheet-field textarea { resize: vertical; }
+.sheet-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.sheet-chip, .range-controls button, .sheet-nudges button { min-height: 44px; padding: 9px 13px; border: 1px solid #bda99f; border-radius: 3px; background: #fffdf8; color: var(--ink); font: 600 14px/1.2 "Avenir Next", sans-serif; cursor: pointer; }
+.sheet-chip.selected, .sheet-chip[aria-checked="true"], .sheet-chip[aria-pressed="true"] { border-color: var(--wine); background: var(--wine); color: #fff; }
+.sheet-chip:focus-visible, .range-controls button:focus-visible, .sheet-nudges button:focus-visible, .sheet-submit:focus-visible { outline: 3px solid #ca9d64; outline-offset: 2px; }
+.sheet-nudges { display: flex; align-items: center; gap: 12px; margin-top: 8px; color: var(--muted); font-size: 14px; }
+.sheet-nudges button { min-width: 44px; padding: 0; font-size: 20px; }
+.sheet-nudges button:disabled { opacity: .4; cursor: default; }
+.sheet-nudges output { min-width: 88px; text-align: center; }
+.aroma-count { display: flex; justify-content: space-between; margin-bottom: 8px; color: var(--muted); font-size: 14px; }
+.aroma-count strong { color: var(--wine); font-size: 17px; }
+.aroma-picker [role="status"] { min-height: 20px; margin-bottom: 6px; color: var(--wine); font-size: 13px; }
+.aroma-family { margin: 20px 0 26px; }
+.aroma-family h3 { margin: 0 0 8px; border-bottom: 1px solid var(--rule); font: 600 20px/1.3 "Iowan Old Style", Georgia, serif; }
+.aroma-category { margin: 12px 0 18px; }
+.aroma-category h4 { margin: 0 0 8px; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.location-fields { display: grid; gap: 12px; }
+.range-display { margin: 2px 0 10px; color: var(--wine); font: 600 23px/1.2 "Iowan Old Style", Georgia, serif; }
+.range-direct { display: flex; gap: 10px; margin-bottom: 10px; }
+.range-direct label { display: grid; gap: 4px; flex: 1; min-width: 0; color: #6e625b; font-size: 12px; font-weight: 700; }
+.range-direct input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 8px; border: 1px solid #bda99f; border-radius: 3px; background: #fffdf8; color: var(--ink); }
+.range-controls { display: grid; grid-template-columns: minmax(50px, 1fr) 44px 44px minmax(30px, 1fr) 44px 44px; align-items: center; gap: 7px; }
+.range-controls button { padding: 0; font-size: 20px; }
+.range-controls button:last-child:nth-child(7) { grid-column: 1 / -1; width: 64px; font-size: 14px; }
+.sheet-comments { margin-top: 24px; }
+.sheet-submit { width: 100%; min-height: 54px; margin-top: 8px; border: 0; border-radius: 3px; background: var(--wine); color: #fff; font: 700 16px "Avenir Next", sans-serif; cursor: pointer; }
+@media (min-width: 600px) { .location-fields { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: no-preference) { .sheet-chip, .sheet-submit { transition: background-color .16s ease, border-color .16s ease; } }

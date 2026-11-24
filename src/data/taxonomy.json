@@ -1,0 +1,2097 @@
+{
+  "families": [
+    {
+      "id": "fruit",
+      "name": "Fruit"
+    },
+    {
+      "id": "bakeshop",
+      "name": "Coffee/bake shop"
+    },
+    {
+      "id": "mineral",
+      "name": "Mineral/chemical"
+    },
+    {
+      "id": "tobacco",
+      "name": "Tobacco shop"
+    },
+    {
+      "id": "garden",
+      "name": "Garden"
+    },
+    {
+      "id": "faults",
+      "name": "Faults"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tree-fruit",
+      "name": "Tree fruit",
+      "family": "fruit",
+      "lists": [
+        "white"
+      ],
+      "cluster": [
+        "apricot",
+        "peach",
+        "pear"
+      ]
+    },
+    {
+      "id": "citrus-fruit",
+      "name": "Citrus fruit",
+      "family": "fruit",
+      "lists": [
+        "white"
+      ],
+      "cluster": [
+        "lemon",
+        "lime",
+        "grapefruit"
+      ]
+    },
+    {
+      "id": "tropical-fruit",
+      "name": "Tropical fruit",
+      "family": "fruit",
+      "lists": [
+        "white"
+      ],
+      "cluster": [
+        "melon",
+        "banana",
+        "lychee"
+      ]
+    },
+    {
+      "id": "red-fruit",
+      "name": "Red fruit",
+      "family": "fruit",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "raspberry",
+        "red-cherry",
+        "plum"
+      ]
+    },
+    {
+      "id": "black-fruit",
+      "name": "Black fruit",
+      "family": "fruit",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "blueberry",
+        "blackberry",
+        "black-cherry"
+      ]
+    },
+    {
+      "id": "baked-dried",
+      "name": "Baked/dried",
+      "family": "fruit",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "prune",
+        "dried-red-fruit",
+        "baked-red-fruit"
+      ]
+    },
+    {
+      "id": "nuts",
+      "name": "Nuts",
+      "family": "bakeshop",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "toasted-hazelnut",
+        "walnut",
+        "almond"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "family": "bakeshop",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "yeast",
+        "toast",
+        "biscuit"
+      ]
+    },
+    {
+      "id": "sauces",
+      "name": "Sauces",
+      "family": "bakeshop",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "caramel",
+        "toffee",
+        "vanilla"
+      ]
+    },
+    {
+      "id": "spices",
+      "name": "Spices",
+      "family": "bakeshop",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "cinnamon",
+        "clove",
+        "orange-peel"
+      ]
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "family": "bakeshop",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "smoke",
+        "coconut"
+      ]
+    },
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "family": "mineral",
+      "lists": [
+        "white"
+      ],
+      "cluster": [
+        "chalk",
+        "flint",
+        "petrol"
+      ]
+    },
+    {
+      "id": "tobacco",
+      "name": "Tobacco",
+      "family": "tobacco",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "pine",
+        "cigar",
+        "cigarette"
+      ]
+    },
+    {
+      "id": "barnyard",
+      "name": "Barnyard",
+      "family": "garden",
+      "lists": [
+        "white"
+      ],
+      "cluster": [
+        "grass",
+        "hay",
+        "straw"
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "family": "garden",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "forest",
+        "mud",
+        "dirt"
+      ]
+    },
+    {
+      "id": "herbal",
+      "name": "Herbal",
+      "family": "garden",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "tomato-vine",
+        "dill",
+        "chives"
+      ]
+    },
+    {
+      "id": "vegetable",
+      "name": "Vegetable",
+      "family": "garden",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "cucumber",
+        "bell-pepper",
+        "asparagus"
+      ]
+    },
+    {
+      "id": "floral",
+      "name": "Floral",
+      "family": "garden",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "rose",
+        "peony",
+        "orange-blossom"
+      ]
+    },
+    {
+      "id": "cork-taint",
+      "name": "Cork taint (TCA)",
+      "family": "faults",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "wet-cardboard",
+        "wet-dog"
+      ]
+    },
+    {
+      "id": "brett",
+      "name": "Brett",
+      "family": "faults",
+      "lists": [
+        "red"
+      ],
+      "cluster": [
+        "band-aid",
+        "horse",
+        "sweaty-saddle"
+      ]
+    },
+    {
+      "id": "volatile-acidity",
+      "name": "Volatile acidity",
+      "family": "faults",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "vinegar"
+      ]
+    },
+    {
+      "id": "oxidized",
+      "name": "Oxidized",
+      "family": "faults",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "bruised-apple"
+      ]
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "family": "faults",
+      "lists": [
+        "white",
+        "red"
+      ],
+      "cluster": [
+        "stewed-fruit"
+      ]
+    }
+  ],
+  "descriptors": [
+    {
+      "id": "apricot",
+      "name": "Apricot",
+      "group": "apricot",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tree-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "group": "peach",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tree-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pear",
+      "name": "Pear",
+      "group": "pear",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tree-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "group": "apple",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tree-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "group": "lemon+lime",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "group": "lemon+lime",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "grapefruit",
+      "name": "Grapefruit",
+      "group": "grapefruit+pomelo",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "group": "orange+tangerine",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tangerine",
+      "name": "Tangerine",
+      "group": "orange+tangerine",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pomelo",
+      "name": "Pomelo",
+      "group": "grapefruit+pomelo",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "citrus-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "group": "melon",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "group": "banana",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lychee",
+      "name": "Lychee",
+      "group": "lychee",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "group": "coconut",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "oak",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "group": "pineapple",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "passion-fruit",
+      "name": "Passion fruit",
+      "group": "passion-fruit",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "fruit-salad",
+      "name": "Fruit salad",
+      "group": "fruit-salad",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "group": "mango",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "golden-raisin",
+      "name": "Golden raisin",
+      "group": "golden-raisin",
+      "placements": [
+        {
+          "list": "white",
+          "family": "fruit",
+          "category": "tropical-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "raspberry",
+      "name": "Raspberry",
+      "group": "raspberry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "red-cherry",
+      "name": "Red cherry",
+      "group": "red-cherry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "group": "plum",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "red-currant",
+      "name": "Red currant",
+      "group": "red-currant",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cranberry",
+      "name": "Cranberry",
+      "group": "cranberry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "group": "strawberry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "red-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "group": "blueberry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "black-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "blackberry",
+      "name": "Blackberry",
+      "group": "blackberry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "black-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "black-cherry",
+      "name": "Black cherry",
+      "group": "black-cherry",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "black-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "black-currant",
+      "name": "Black currant",
+      "group": "black-currant",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "black-fruit",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prune",
+      "name": "Prune",
+      "group": "prune",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "dried-red-fruit",
+      "name": "Dried red fruit",
+      "group": "dried-red-fruit",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "baked-red-fruit",
+      "name": "Baked red fruit",
+      "group": "baked-red-fruit",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "raisin",
+      "name": "Raisin",
+      "group": "raisin",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "jam",
+      "name": "Jam",
+      "group": "jam",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "fig",
+      "name": "Fig",
+      "group": "fig",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "baked-plum",
+      "name": "Baked plum",
+      "group": "baked-plum",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "baked-black-fruit",
+      "name": "Baked black fruit",
+      "group": "baked-black-fruit",
+      "placements": [
+        {
+          "list": "red",
+          "family": "fruit",
+          "category": "baked-dried",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "toasted-hazelnut",
+      "name": "Toasted hazelnut",
+      "group": "toasted-hazelnut",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "group": "walnut",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "almond",
+      "name": "Almond",
+      "group": "almond",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "group": "nutmeg",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "nuts",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "yeast",
+      "name": "Yeast",
+      "group": "yeast",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "group": "toast",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "group": "biscuit",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "dough",
+      "name": "Dough",
+      "group": "dough",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "bread",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "group": "caramel",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "group": "toffee",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "group": "vanilla",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "butterscotch",
+      "name": "Butterscotch",
+      "group": "butterscotch",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "group": "honey",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "group": "cream",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "group": "butter",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "custard",
+      "name": "Custard",
+      "group": "custard",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "group": "chocolate",
+      "placements": [
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "sauces",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "group": "cinnamon",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "clove",
+      "name": "Clove",
+      "group": "clove",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "orange-peel",
+      "name": "Orange peel",
+      "group": "orange-peel",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "anise",
+      "name": "Anise",
+      "group": "anise",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "group": "ginger",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "black-pepper",
+      "name": "Black pepper",
+      "group": "black-pepper",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "white-pepper",
+      "name": "White pepper",
+      "group": "white-pepper",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cardamom",
+      "name": "Cardamom",
+      "group": "cardamom",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "bubblegum",
+      "name": "Bubblegum",
+      "group": "bubblegum",
+      "placements": [
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "spices",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "group": "smoke",
+      "placements": [
+        {
+          "list": "white",
+          "family": "bakeshop",
+          "category": "oak",
+          "stage": "secondary"
+        },
+        {
+          "list": "red",
+          "family": "bakeshop",
+          "category": "oak",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "group": "chalk",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "group": "flint",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "petrol",
+      "name": "Petrol",
+      "group": "petrol",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "ammonia",
+      "name": "Ammonia",
+      "group": "ammonia",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "group": "steel",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "wet-stone",
+      "name": "Wet stone",
+      "group": "wet-stone",
+      "placements": [
+        {
+          "list": "white",
+          "family": "mineral",
+          "category": "mineral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "group": "pine",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "tertiary"
+        },
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cigar",
+      "name": "Cigar",
+      "group": "cigar",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "cigarette",
+      "name": "Cigarette",
+      "group": "cigarette",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "leather",
+      "name": "Leather",
+      "group": "leather",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar",
+      "group": "cedar",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "secondary"
+        }
+      ]
+    },
+    {
+      "id": "tar",
+      "name": "Tar",
+      "group": "tar",
+      "placements": [
+        {
+          "list": "red",
+          "family": "tobacco",
+          "category": "tobacco",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "Grass",
+      "group": "grass",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "barnyard",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hay",
+      "name": "Hay",
+      "group": "hay",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "barnyard",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "straw",
+      "name": "Straw",
+      "group": "straw",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "barnyard",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "group": "forest",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "group": "mud",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "dirt",
+      "name": "Dirt",
+      "group": "dirt",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "manure",
+      "name": "Manure",
+      "group": "manure",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "dust",
+      "name": "Dust",
+      "group": "dust",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "earth",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "tomato-vine",
+      "name": "Tomato vine",
+      "group": "tomato-vine",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "group": "dill",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "chives",
+      "name": "Chives",
+      "group": "chives",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "group": "tea",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus",
+      "group": "eucalyptus",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "group": "mint",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lanolin",
+      "name": "Lanolin",
+      "group": "lanolin",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "herbal",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "group": "cucumber",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "bell-pepper",
+      "name": "Bell pepper",
+      "group": "bell-pepper",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "asparagus",
+      "name": "Asparagus",
+      "group": "asparagus",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "group": "tomato",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "group": "olive",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gooseberry",
+      "name": "Gooseberry",
+      "group": "gooseberry",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "green-pepper",
+      "name": "Green pepper",
+      "group": "green-pepper",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "green-olive",
+      "name": "Green olive",
+      "group": "green-olive",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "black-olive",
+      "name": "Black olive",
+      "group": "black-olive",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "group": "mushroom",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "vegetable",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "group": "rose",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "peony",
+      "name": "Peony",
+      "group": "peony",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "orange-blossom",
+      "name": "Orange blossom",
+      "group": "orange-blossom",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "honeysuckle",
+      "name": "Honeysuckle",
+      "group": "honeysuckle",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "group": "violet",
+      "placements": [
+        {
+          "list": "white",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "geranium",
+      "name": "Geranium",
+      "group": "geranium",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "group": "lavender",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "group": "lilac",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "dried-flower",
+      "name": "Dried flower",
+      "group": "dried-flower",
+      "placements": [
+        {
+          "list": "red",
+          "family": "garden",
+          "category": "floral",
+          "stage": "tertiary"
+        }
+      ]
+    },
+    {
+      "id": "wet-cardboard",
+      "name": "Wet cardboard",
+      "group": "wet-cardboard",
+      "placements": [
+        {
+          "list": "white",
+          "family": "faults",
+          "category": "cork-taint",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "cork-taint",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "wet-dog",
+      "name": "Wet dog",
+      "group": "wet-dog",
+      "placements": [
+        {
+          "list": "white",
+          "family": "faults",
+          "category": "cork-taint",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "cork-taint",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "band-aid",
+      "name": "Band-aid",
+      "group": "band-aid",
+      "placements": [
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "brett",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "group": "horse",
+      "placements": [
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "brett",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "sweaty-saddle",
+      "name": "Sweaty saddle",
+      "group": "sweaty-saddle",
+      "placements": [
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "brett",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar",
+      "group": "vinegar",
+      "placements": [
+        {
+          "list": "white",
+          "family": "faults",
+          "category": "volatile-acidity",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "volatile-acidity",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "bruised-apple",
+      "name": "Bruised apple",
+      "group": "bruised-apple",
+      "placements": [
+        {
+          "list": "white",
+          "family": "faults",
+          "category": "oxidized",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "oxidized",
+          "stage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "stewed-fruit",
+      "name": "Stewed fruit",
+      "group": "stewed-fruit",
+      "placements": [
+        {
+          "list": "white",
+          "family": "faults",
+          "category": "cooked",
+          "stage": "primary"
+        },
+        {
+          "list": "red",
+          "family": "faults",
+          "category": "cooked",
+          "stage": "primary"
+        }
+      ]
+    }
+  ]
+}

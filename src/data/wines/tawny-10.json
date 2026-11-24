@@ -1,0 +1,23 @@
+{
+  "id": "tawny-10",
+  "answer": { "wine": "port-tawny-10", "country": "portugal", "region": "douro-valley" },
+  "style": "fortified", "color": "red", "glass": "port",
+  "vintage": { "nv": true, "apparentAge": [10, 12] },
+  "appearance": { "hue": 1.0, "intensity": 0.9, "hueAgeRate": 0.22, "intensityAgeRate": -0.035 },
+  "aromaIntensity": { "level": 2, "mod": "+" },
+  "aromas": [
+    { "descriptor": "fig", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "raisin", "prevalence": "common", "stage": "primary" },
+    { "descriptor": "walnut", "prevalence": "common", "stage": "tertiary" },
+    { "descriptor": "toasted-hazelnut", "prevalence": "common", "stage": "tertiary" },
+    { "descriptor": "caramel", "prevalence": "common", "stage": "tertiary" },
+    { "descriptor": "toffee", "prevalence": "occasional", "stage": "tertiary" },
+    { "descriptor": "orange-peel", "prevalence": "occasional", "stage": "tertiary" },
+    { "descriptor": "cinnamon", "prevalence": "occasional", "stage": "secondary" },
+    { "descriptor": "vanilla", "prevalence": "occasional", "stage": "secondary" }
+  ],
+  "structure": { "carbonation": "NA", "dryness": { "level": 2 }, "acidity": { "level": 1 },
+    "tannin": { "level": 0, "mod": "+" }, "body": { "level": 2, "mod": "-" }, "abvTenths": [195, 205], "residualSugarTenthsGPerL": [950, 1100], "finishSec": 12 },
+  "faultsAllowed": ["cork-taint", "volatile-acidity"],
+  "aging": { "peak": [0, 40], "tertiaryFrom": 5 }
+}

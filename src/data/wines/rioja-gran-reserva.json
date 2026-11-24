@@ -1,0 +1,24 @@
+{
+  "id": "rioja-gran-reserva",
+  "answer": { "wine": "tempranillo", "country": "spain", "region": "rioja-gran-reserva" },
+  "style": "still", "color": "red", "glass": "standard",
+  "vintage": { "range": [2010, 2016] },
+  "appearance": { "hue": 1.0, "intensity": 0.9, "hueAgeRate": 0.12, "intensityAgeRate": -0.02 },
+  "aromaIntensity": { "level": 2 },
+  "aromas": [
+    { "descriptor": "red-cherry", "prevalence": "common", "stage": "primary", "driedForm": "dried-red-fruit" },
+    { "descriptor": "plum", "prevalence": "common", "stage": "primary", "driedForm": "prune" },
+    { "descriptor": "vanilla", "prevalence": "common", "stage": "secondary" },
+    { "descriptor": "coconut", "prevalence": "common", "stage": "secondary" },
+    { "descriptor": "dill", "prevalence": "occasional", "stage": "secondary" },
+    { "descriptor": "clove", "prevalence": "occasional", "stage": "secondary" },
+    { "descriptor": "leather", "prevalence": "common", "stage": "tertiary" },
+    { "descriptor": "cigar", "prevalence": "common", "stage": "tertiary" },
+    { "descriptor": "mushroom", "prevalence": "occasional", "stage": "tertiary" },
+    { "descriptor": "forest", "prevalence": "occasional", "stage": "tertiary" }
+  ],
+  "structure": { "carbonation": "NA", "dryness": { "level": 0 }, "acidity": { "level": 1, "mod": "+" },
+    "tannin": { "level": 1 }, "body": { "level": 1, "mod": "+" }, "abvTenths": [135, 145], "residualSugarTenthsGPerL": [5, 30], "finishSec": 9 },
+  "faultsAllowed": ["cork-taint", "brett", "volatile-acidity", "cooked"],
+  "aging": { "peak": [10, 25], "tertiaryFrom": 6, "tanninSoftensAfter": 8, "tanninSoftening": 1 }
+}
