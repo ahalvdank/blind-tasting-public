@@ -6,7 +6,7 @@ An iPhone practice round for the Wine Professional Level III deductive tasting e
 
 ## How this was built
 
-I was the architect, product manager and engineering team lead; AI coding agents worked like my staff engineers and wrote most of the code. The live app is at https://blindtaste.kellidoscope.com.
+I was the architect, product manager and engineering team lead. I wrote code, and AI coding agents acted like my staff engineers and force multipliers. The live app is at https://blindtaste.kellidoscope.com.
 
 ## Run locally
 
