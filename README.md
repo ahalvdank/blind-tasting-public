@@ -1,5 +1,7 @@
 # Blind Tasting
 
+Part of [portfolio.kellidoscope.com](https://portfolio.kellidoscope.com).
+
 An iPhone practice round for the Wine Professional Level III deductive tasting exam. Look at a simulated glass, swirl, nose, and sip with phone motion or on-screen controls, then fill in the tasting sheet. The report explains each point of the practice score. M1 has four wines: Sancerre, Rioja Gran Reserva, non-vintage Champagne, and 10-year tawny Port.
 
 ## How this was built
